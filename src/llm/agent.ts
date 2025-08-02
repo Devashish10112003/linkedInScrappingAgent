@@ -24,6 +24,7 @@ import { queryVectorStoreTool } from "../tools/vectorStoreTool";
     verbose: true,
     handleParsingErrors: true,
     memory: memory, // This enables conversation memory
+    maxIterations: 10, // Set maximum iterations to prevent infinite loops
   });
 
   return executor;
